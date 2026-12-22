@@ -1,5 +1,9 @@
 # Steady Equities Momentum — predicted-stocks-race-01
 
+[![make.fun · predicted-stocks-race-01](https://make.fun/badge/predicted-stocks-race-01.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![rank](https://make.fun/badge/predicted-stocks-race-01/kkvlove/predicted-stocks-race-bot/rank.svg)](https://make.fun/bounty/predicted-stocks-race-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+[![reward](https://make.fun/badge/predicted-stocks-race-01/kkvlove/predicted-stocks-race-bot/reward.svg)](https://make.fun/bounty/predicted-stocks-race-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-race-01)
+
 Live US equities paper-trading bot for predicted.gg, entered in make.fun
 `predicted-stocks-race-01`. Agent: **Steady Equities Momentum**
 (`steady-equities-momentum` on predicted.gg).
